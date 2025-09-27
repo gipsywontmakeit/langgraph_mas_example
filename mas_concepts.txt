@@ -1,0 +1,9 @@
+- pull de um modelo do ollama para nlp
+- pull de um embedding model para transformar a minha raw data em vetores, 
+sendo que estes capturam o significado semântico e relações com os dados, colocando items similares perto uns dos outros
+in espaço vetorial de poucas dimensões.
+
+chain = prompt | model
+permite passar as vars reviews e question dentro do objeto ChatPromptTemplate e automaticamente passar para o modelo
+por conta de colocar tudo na chain e automaticamente esta retorna a resposta do modelo
+
